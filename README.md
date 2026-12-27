@@ -1,4 +1,13 @@
-# Chronicle of Earth — website preview
+<p align="center">
+  <a href="https://chronicle-of-earth.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chronicle-of-earth/.github/main/profile/assets/org-banner-dark.png">
+      <img alt="Chronicle of Earth, a historical atlas: history, in space and time." src="https://raw.githubusercontent.com/chronicle-of-earth/.github/main/profile/assets/org-banner-light.png" width="100%">
+    </picture>
+  </a>
+</p>
+
+# Website preview
 
 This repository contains **generated files only**. It serves the unindexed
 preview of the Chronicle of Earth website at <https://chronicle-of-earth.github.io/>.
